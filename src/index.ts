@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Build: 2026-12-22 17:30:12 | run 1797978612
+// Build: 2026-12-22 19:00:07 | run 1797984007
 import { Command } from "commander";
 import { existsSync, writeFileSync, mkdirSync, copyFileSync } from "fs";
 import { join, resolve } from "path";
